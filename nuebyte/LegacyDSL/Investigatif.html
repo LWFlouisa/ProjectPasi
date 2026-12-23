@@ -1,0 +1,1962 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="generator" content="Crystal Docs 1.21.0">
+<meta name="crystal_docs.project_version" content="0.0.1">
+<meta name="crystal_docs.project_name" content="nuebyte">
+
+
+
+<link href="../css/style.css" rel="stylesheet" type="text/css" />
+<script type="text/javascript" src="../js/doc.js"></script>
+
+  <meta name="repository-name" content="nuebyte">
+  <title>LegacyDSL::Investigatif - nuebyte 0.0.1</title>
+  <script type="text/javascript">
+    CrystalDocs.base_path = "../";
+  </script>
+</head>
+<body>
+
+<svg class="hidden">
+  <symbol id="octicon-link" viewBox="0 0 16 16">
+    <path fill="currentColor" fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+  </symbol>
+</svg>
+<input type="checkbox" id="sidebar-btn">
+<label for="sidebar-btn" id="sidebar-btn-label">
+  <svg class="open" xmlns="http://www.w3.org/2000/svg" height="2em" width="2em" viewBox="0 0 512 512"><title>Open Sidebar</title><path fill="currentColor" d="M80 96v64h352V96H80zm0 112v64h352v-64H80zm0 112v64h352v-64H80z"></path></svg>
+  <svg class="close" xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 512 512"><title>Close Sidebar</title><path fill="currentColor" d="m118.6 73.4-45.2 45.2L210.7 256 73.4 393.4l45.2 45.2L256 301.3l137.4 137.3 45.2-45.2L301.3 256l137.3-137.4-45.2-45.2L256 210.7Z"></path></svg>
+</label>
+<div class="sidebar">
+  <div class="sidebar-header">
+    <div class="search-box">
+      <input type="search" class="search-input" placeholder="Search..." spellcheck="false" aria-label="Search">
+    </div>
+
+    <div class="project-summary">
+      <h1 class="project-name">
+        <a href="../index.html">
+          nuebyte
+        </a>
+      </h1>
+
+      <span class="project-version">
+        0.0.1
+      </span>
+    </div>
+  </div>
+
+  <div class="search-results hidden">
+    <ul class="search-list"></ul>
+  </div>
+
+  <div class="types-list">
+    <ul>
+  
+  <li class=" " data-id="nuebyte/toplevel" data-name="top level namespace">
+      <a href="../toplevel.html">Top Level Namespace</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/ComplexSimulations" data-name="complexsimulations">
+      <a href="../ComplexSimulations.html">ComplexSimulations</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/Filters" data-name="filters">
+      <a href="../Filters.html">Filters</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/FloorPlanPredictions" data-name="floorplanpredictions">
+      <a href="../FloorPlanPredictions.html">FloorPlanPredictions</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/Globals" data-name="globals">
+      <a href="../Globals.html">Globals</a>
+      
+    </li>
+  
+  <li class="parent open current" data-id="nuebyte/LegacyDSL" data-name="legacydsl">
+      <a href="../LegacyDSL.html">LegacyDSL</a>
+      
+        <ul>
+  
+  <li class=" " data-id="nuebyte/LegacyDSL/Cerberus" data-name="legacydsl::cerberus">
+      <a href="../LegacyDSL/Cerberus.html">Cerberus</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/LegacyDSL/EnemyTracking" data-name="legacydsl::enemytracking">
+      <a href="../LegacyDSL/EnemyTracking.html">EnemyTracking</a>
+      
+    </li>
+  
+  <li class=" current" data-id="nuebyte/LegacyDSL/Investigatif" data-name="legacydsl::investigatif">
+      <a href="../LegacyDSL/Investigatif.html">Investigatif</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/LegacyDSL/PlayerTracking" data-name="legacydsl::playertracking">
+      <a href="../LegacyDSL/PlayerTracking.html">PlayerTracking</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/MatrixTypes" data-name="matrixtypes">
+      <a href="../MatrixTypes.html">MatrixTypes</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/Metadoc" data-name="metadoc">
+      <a href="../Metadoc.html">Metadoc</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/MetricsOfAnalyticIncrementDiagnostics" data-name="metricsofanalyticincrementdiagnostics">
+      <a href="../MetricsOfAnalyticIncrementDiagnostics.html">MetricsOfAnalyticIncrementDiagnostics</a>
+      
+    </li>
+  
+  <li class="parent " data-id="nuebyte/Nehangyaku" data-name="nehangyaku">
+      <a href="../Nehangyaku.html">Nehangyaku</a>
+      
+        <ul>
+  
+  <li class=" " data-id="nuebyte/Nehangyaku/Daemonology" data-name="nehangyaku::daemonology">
+      <a href="../Nehangyaku/Daemonology.html">Daemonology</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/Nehangyaku/DietyCurse" data-name="nehangyaku::dietycurse">
+      <a href="../Nehangyaku/DietyCurse.html">DietyCurse</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/Nehangyaku/DietyPower" data-name="nehangyaku::dietypower">
+      <a href="../Nehangyaku/DietyPower.html">DietyPower</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/Nehangyaku/Numerologique" data-name="nehangyaku::numerologique">
+      <a href="../Nehangyaku/Numerologique.html">Numerologique</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/Nehangyaku/Worship" data-name="nehangyaku::worship">
+      <a href="../Nehangyaku/Worship.html">Worship</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class="parent " data-id="nuebyte/Obelisk" data-name="obelisk">
+      <a href="../Obelisk.html">Obelisk</a>
+      
+        <ul>
+  
+  <li class=" " data-id="nuebyte/Obelisk/DataRecycling" data-name="obelisk::datarecycling">
+      <a href="../Obelisk/DataRecycling.html">DataRecycling</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/Obelisk/Language" data-name="obelisk::language">
+      <a href="../Obelisk/Language.html">Language</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/Obelisk/UnitRecycling" data-name="obelisk::unitrecycling">
+      <a href="../Obelisk/UnitRecycling.html">UnitRecycling</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/ReinforcementStructures" data-name="reinforcementstructures">
+      <a href="../ReinforcementStructures.html">ReinforcementStructures</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/SelectorTypes" data-name="selectortypes">
+      <a href="../SelectorTypes.html">SelectorTypes</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/TreeStructure" data-name="treestructure">
+      <a href="../TreeStructure.html">TreeStructure</a>
+      
+    </li>
+  
+</ul>
+
+  </div>
+</div>
+
+
+<div class="main-content">
+<h1 class="type-name">
+
+  <span class="kind">
+    class
+  </span> LegacyDSL::<wbr>Investigatif
+
+</h1>
+
+
+  <ul class="superclass-hierarchy"><li class="superclass"><a href="../LegacyDSL/Investigatif.html">LegacyDSL::Investigatif</a></li><li class="superclass">Reference</li><li class="superclass">Object</li></ul>
+
+
+
+
+  <h2>
+    <a id="overview" class="anchor" href="#overview">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Overview
+  </h2>
+
+  <p>##############################################################################################################
+Basic Investigatif                                             #
+##############################################################################################################</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2>
+    <a id="defined-in" class="anchor" href="#defined-in">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Defined in:
+  </h2>
+  
+    
+      nuebyte.cr
+    
+    <br/>
+  
+
+
+
+
+
+  
+
+  
+  <h2>
+    <a id="class-method-summary" class="anchor" href="#class-method-summary">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Class Method Summary
+  </h2>
+  <ul class="list-summary">
+    
+      <li class="entry-summary">
+        <a href="#buttai%28b%29-class-method" class="signature"><strong>.buttai</strong>(b)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#cette_incongruisho%28i%2Ca%2Cb%2Cc%29-class-method" class="signature"><strong>.cette_incongruisho</strong>(i, a, b, c)</a>
+        
+          <div class="summary"><p>##############################################################################################################                                           Hybrid FUnctions                                                  # ############################################################################################################## cette_incongruisho(cette(&quot;pomme&quot;, &quot;rouge&quot;), &quot;apple&quot;, &quot;the table&quot;, &quot;garbage can&quot;)</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#collaborate%28a%2Cb%2Cc%29-class-method" class="signature"><strong>.collaborate</strong>(a, b, c)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#connverted_porch%28a%2Cb%29-class-method" class="signature"><strong>.connverted_porch</strong>(a, b)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#contain_leakage%28a%2Cb%29-class-method" class="signature"><strong>.contain_leakage</strong>(a, b)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#couchemujun%28a%2Cb%29-class-method" class="signature"><strong>.couchemujun</strong>(a, b)</a>
+        
+          <div class="summary"><p>Layer contradiction</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#couchemujunkyo%28a%2Cb%29-class-method" class="signature"><strong>.couchemujunkyo</strong>(a, b)</a>
+        
+          <div class="summary"><h1><a id="empty-the-layers-of-contradiction" class="anchor" href="#empty-the-layers-of-contradiction">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Empty the layers of contradiction</h1></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#couchesogo%28a%2Cb%29-class-method" class="signature"><strong>.couchesogo</strong>(a, b)</a>
+        
+          <div class="summary"><p>Layer descrepancy</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#couchesogokyo%28a%2Cb%29-class-method" class="signature"><strong>.couchesogokyo</strong>(a, b)</a>
+        
+          <div class="summary"><h1><a id="emtpy-the-layers-of-descrepancy" class="anchor" href="#emtpy-the-layers-of-descrepancy">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Emtpy the layers of descrepancy</h1></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#daily_activities%28a%2Cb%2Cc%2Cd%2Ce%2Cf%2Cg%2Ch%2Ci%2Cj%29-class-method" class="signature"><strong>.daily_activities</strong>(a, b, c, d, e, f, g, h, i, j)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#differentiate_holopersona%28a%2Cb%29-class-method" class="signature"><strong>.differentiate_holopersona</strong>(a, b)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#discuss_history%28a%2Cb%29-class-method" class="signature"><strong>.discuss_history</strong>(a, b)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#dormatory%28a%2Cb%29-class-method" class="signature"><strong>.dormatory</strong>(a, b)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#extract_persona%28a%2Cb%2Cc%29-class-method" class="signature"><strong>.extract_persona</strong>(a, b, c)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#false_information%28a%2Cb%29-class-method" class="signature"><strong>.false_information</strong>(a, b)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#false_invoice%28a%2Cb%29-class-method" class="signature"><strong>.false_invoice</strong>(a, b)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#fukin%28d%29-class-method" class="signature"><strong>.fukin</strong>(d)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#gehadisoneros%28ab%29-class-method" class="signature"><strong>.gehadisoneros</strong>(a b)</a>
+        
+          <div class="summary"><p>Derived from &quot;gladius black&quot;, a mythological sword that absorbs all light.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#genkei%28a%29-class-method" class="signature"><strong>.genkei</strong>(a)</a>
+        
+          <div class="summary"><h1><a id="archetype-why-a-specific-symbol-happened." class="anchor" href="#archetype-why-a-specific-symbol-happened.">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Archetype why a specific symbol happened.</h1></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#graviteformee%28a%2Cb%29-class-method" class="signature"><strong>.graviteformee</strong>(a, b)</a>
+        
+          <div class="summary"><p>to take abstract concepts and form them into a shape as if moved into a gravitic environment.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#hono%28f%29-class-method" class="signature"><strong>.hono</strong>(f)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#incongruisho%28a%2Cb%2Cc%29-class-method" class="signature"><strong>.incongruisho</strong>(a, b, c)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#is_back_same_size%28a%2Cb%29-class-method" class="signature"><strong>.is_back_same_size</strong>(a, b)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#jiko%28a%2Cb%2Cc%29-class-method" class="signature"><strong>.jiko</strong>(a, b, c)</a>
+        
+          <div class="summary"><h1><a id="ego-specific-people-what-they-think-of-and-how-to-do-it." class="anchor" href="#ego-specific-people-what-they-think-of-and-how-to-do-it.">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Ego specific people what they think of and how to do it.</h1></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#joker_the_babarbian%28a%2Cb%29-class-method" class="signature"><strong>.joker_the_babarbian</strong>(a, b)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#layer_contradiction%28a%2Cb%29-class-method" class="signature"><strong>.layer_contradiction</strong>(a, b)</a>
+        
+          <div class="summary"><p>#########################################################################################                                Layered Contradiction                                   # ######################################################################################### This DSL is for handling contradictions and descrepancies in datasets, using between   # that specified as A, and that specified as B, in order to evaluate what their          # their difference is.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#maisette_incongruisho%28i%2Ca%2Cb%2Cc%29-class-method" class="signature"><strong>.maisette_incongruisho</strong>(i, a, b, c)</a>
+        
+          <div class="summary"><p>maisette_incongruisho(maisette(&quot;pomme&quot;, &quot;rouge&quot;), &quot;apple&quot;, &quot;the table&quot;, &quot;garbage can&quot;)</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#meet_friend%28a%2Cb%29-class-method" class="signature"><strong>.meet_friend</strong>(a, b)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#motif%28e%29-class-method" class="signature"><strong>.motif</strong>(e)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#musee_comprime%28a%29-class-method" class="signature"><strong>.musee_comprime</strong>(a)</a>
+        
+          <div class="summary"><h1><a id="museum-compression" class="anchor" href="#museum-compression">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Museum compression</h1></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#ne_musee_comprime%28a%29-class-method" class="signature"><strong>.ne_musee_comprime</strong>(a)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#ne_poupee_sassoir%28a%29-class-method" class="signature"><strong>.ne_poupee_sassoir</strong>(a)</a>
+        
+          <div class="summary"><h1><a id="instructing-a-doll-to-not-sit-down." class="anchor" href="#instructing-a-doll-to-not-sit-down.">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Instructing a doll to not sit down.</h1></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#necouchemujun%28a%2Cb%29-class-method" class="signature"><strong>.necouchemujun</strong>(a, b)</a>
+        
+          <div class="summary"><p>Mitigate contradiction</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#necouchesogo%28a%2Cb%29-class-method" class="signature"><strong>.necouchesogo</strong>(a, b)</a>
+        
+          <div class="summary"><p>Mitigate descrepancy</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#negehadisoneros%28a%2Cb%29-class-method" class="signature"><strong>.negehadisoneros</strong>(a, b)</a>
+        
+          <div class="summary"><p>The space that which the black gladius once took up.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#negraviteformee%28a%2Cb%29-class-method" class="signature"><strong>.negraviteformee</strong>(a, b)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#neincongruisho%28a%2Cb%2Cc%29-class-method" class="signature"><strong>.neincongruisho</strong>(a, b, c)</a>
+        
+          <div class="summary"><p>neincongruisho</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#nemotif%28e%29-class-method" class="signature"><strong>.nemotif</strong>(e)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#nesabofensu%28a%29-class-method" class="signature"><strong>.nesabofensu</strong>(a)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#nesaborakku%28a%29-class-method" class="signature"><strong>.nesaborakku</strong>(a)</a>
+        
+          <div class="summary"><p>The impact of knowledge transferred to a different domain.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#nesvaneguxixumos%28a%2Cb%29-class-method" class="signature"><strong>.nesvaneguxixumos</strong>(a, b)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#netemps%28c%29-class-method" class="signature"><strong>.netemps</strong>(c)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#neunir%28a%2Cb%2Cc%29-class-method" class="signature"><strong>.neunir</strong>(a, b, c)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#nibuttai%28b%29-class-method" class="signature"><strong>.nibuttai</strong>(b)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#nifukin%28d%29-class-method" class="signature"><strong>.nifukin</strong>(d)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#nigenkei%28a%29-class-method" class="signature"><strong>.nigenkei</strong>(a)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#nightly_activities%28a%2Cb%2Cc%2Cd%2Ce%29-class-method" class="signature"><strong>.nightly_activities</strong>(a, b, c, d, e)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#nihono%28f%29-class-method" class="signature"><strong>.nihono</strong>(f)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#nijiko%28a%2Cb%2Cc%29-class-method" class="signature"><strong>.nijiko</strong>(a, b, c)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#ninom%28a%29-class-method" class="signature"><strong>.ninom</strong>(a)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#ninoremodei%28a%29-class-method" class="signature"><strong>.ninoremodei</strong>(a)</a>
+        
+          <div class="summary"><p>That impression of #{a} that has warped into a black expanse.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#nom%28a%29-class-method" class="signature"><strong>.nom</strong>(a)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#noremodei%28a%29-class-method" class="signature"><strong>.noremodei</strong>(a)</a>
+        
+          <div class="summary"><p>That #{a} is warped into a black expanse.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#observe_wendigo_poodle%28a%2Cb%2Cc%29-class-method" class="signature"><strong>.observe_wendigo_poodle</strong>(a, b, c)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#park_car%28a%2Cb%29-class-method" class="signature"><strong>.park_car</strong>(a, b)</a>
+        
+          <div class="summary"><p>#########################################################################################################                                       Daily And Nightly Activities                                     # #########################################################################################################          This documents daily and nightly activities with an agentic MC that the user instructs.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#persona_select_item%28a%2Cb%29-class-method" class="signature"><strong>.persona_select_item</strong>(a, b)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#poupee_sassoir%28a%29-class-method" class="signature"><strong>.poupee_sassoir</strong>(a)</a>
+        
+          <div class="summary"><h1><a id="instructing-a-doll-to-sit-down." class="anchor" href="#instructing-a-doll-to-sit-down.">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Instructing a doll to sit down.</h1></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#sabofensu%28a%29-class-method" class="signature"><strong>.sabofensu</strong>(a)</a>
+        
+          <div class="summary"><h1><a id="derived-from-the-term-sabot-de-bois-and-fensu-in-japanese-indicates-a-lack-of-specific-opinion-about-ancient-artifacts." class="anchor" href="#derived-from-the-term-sabot-de-bois-and-fensu-in-japanese-indicates-a-lack-of-specific-opinion-about-ancient-artifacts.">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Derived from the term Sabot De Bois and Fensu in Japanese, indicates a lack of specific opinion about ancient artifacts.</h1></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#sabofensu_incongruisho%28i%2Ca%2Cb%2Cc%29-class-method" class="signature"><strong>.sabofensu_incongruisho</strong>(i, a, b, c)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#sabofensu_neincongruisho%28i%2Ca%2Cb%2Cc%29-class-method" class="signature"><strong>.sabofensu_neincongruisho</strong>(i, a, b, c)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#saborakku%28a%29-class-method" class="signature"><strong>.saborakku</strong>(a)</a>
+        
+          <div class="summary"><p>Rack of loosely tethered shoes represent moving knowledge to other domains.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#saborakku_incongruisho%28i%2Ca%2Cb%2Cc%29-class-method" class="signature"><strong>.saborakku_incongruisho</strong>(i, a, b, c)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#shared_restroom%28a%2Cb%29-class-method" class="signature"><strong>.shared_restroom</strong>(a, b)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#sinon_incongruisho%28i%2Ca%2Cb%2Cc%29-class-method" class="signature"><strong>.sinon_incongruisho</strong>(i, a, b, c)</a>
+        
+          <div class="summary"><p>sinon_incongruisho(maisette(&quot;pomme&quot;, &quot;rouge&quot;), &quot;apple&quot;, &quot;the table&quot;, &quot;garbage can&quot;)</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#soda_fountain%28a%2Cb%29-class-method" class="signature"><strong>.soda_fountain</strong>(a, b)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#svaneguxixumos%28a%2Cb%29-class-method" class="signature"><strong>.svaneguxixumos</strong>(a, b)</a>
+        
+          <div class="summary"><h1><a id="sangui-de-shiyuzumi-cinnabar-red-sumi-ink-laced-with-blood" class="anchor" href="#sangui-de-shiyuzumi-cinnabar-red-sumi-ink-laced-with-blood">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Sangui De Shiyuzumi -- Cinnabar red sumi ink laced with blood</h1></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#temps%28c%29-class-method" class="signature"><strong>.temps</strong>(c)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#tug_at_raincoat%28a%2Cb%29-class-method" class="signature"><strong>.tug_at_raincoat</strong>(a, b)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#unir%28a%2Cb%2Cc%29-class-method" class="signature"><strong>.unir</strong>(a, b, c)</a>
+        
+          <div class="summary"><h1><a id="unite-specific-people-at-a-time-and-place" class="anchor" href="#unite-specific-people-at-a-time-and-place">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Unite specific people at a time and place</h1></div>
+        
+      </li>
+    
+  </ul>
+
+
+  
+
+  
+  <h2>
+    <a id="instance-method-summary" class="anchor" href="#instance-method-summary">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Instance Method Summary
+  </h2>
+  <ul class="list-summary">
+    
+      <li class="entry-summary">
+        <a href="#saborakku_neincongruisho%28i%2Ca%2Cb%2Cc%29-instance-method" class="signature"><strong>#saborakku_neincongruisho</strong>(i, a, b, c)</a>
+        
+      </li>
+    
+  </ul>
+
+
+
+  <div class="methods-inherited">
+    
+      
+
+
+      
+
+
+      
+
+
+      
+
+
+    
+      
+
+
+      
+
+
+      
+
+
+      
+
+
+    
+  </div>
+
+  
+
+  
+  <h2>
+    <a id="class-method-detail" class="anchor" href="#class-method-detail">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Class Method Detail
+  </h2>
+  
+    <div class="entry-detail" id="buttai(b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>buttai</strong>(b)
+
+        <a class="method-permalink" href="#buttai%28b%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="cette_incongruisho(i,a,b,c)-class-method">
+      <div class="signature">
+        
+        def self.<strong>cette_incongruisho</strong>(i, a, b, c)
+
+        <a class="method-permalink" href="#cette_incongruisho%28i%2Ca%2Cb%2Cc%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>##############################################################################################################
+Hybrid FUnctions                                                  #
+##############################################################################################################
+cette_incongruisho(cette(&quot;pomme&quot;, &quot;rouge&quot;), &quot;apple&quot;, &quot;the table&quot;, &quot;garbage can&quot;)</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="collaborate(a,b,c)-class-method">
+      <div class="signature">
+        
+        def self.<strong>collaborate</strong>(a, b, c)
+
+        <a class="method-permalink" href="#collaborate%28a%2Cb%2Cc%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="connverted_porch(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>connverted_porch</strong>(a, b)
+
+        <a class="method-permalink" href="#connverted_porch%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="contain_leakage(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>contain_leakage</strong>(a, b)
+
+        <a class="method-permalink" href="#contain_leakage%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="couchemujun(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>couchemujun</strong>(a, b)
+
+        <a class="method-permalink" href="#couchemujun%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Layer contradiction</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="couchemujunkyo(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>couchemujunkyo</strong>(a, b)
+
+        <a class="method-permalink" href="#couchemujunkyo%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h1><a id="empty-the-layers-of-contradiction" class="anchor" href="#empty-the-layers-of-contradiction">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Empty the layers of contradiction</h1>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="couchesogo(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>couchesogo</strong>(a, b)
+
+        <a class="method-permalink" href="#couchesogo%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Layer descrepancy</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="couchesogokyo(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>couchesogokyo</strong>(a, b)
+
+        <a class="method-permalink" href="#couchesogokyo%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h1><a id="emtpy-the-layers-of-descrepancy" class="anchor" href="#emtpy-the-layers-of-descrepancy">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Emtpy the layers of descrepancy</h1>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="daily_activities(a,b,c,d,e,f,g,h,i,j)-class-method">
+      <div class="signature">
+        
+        def self.<strong>daily_activities</strong>(a, b, c, d, e, f, g, h, i, j)
+
+        <a class="method-permalink" href="#daily_activities%28a%2Cb%2Cc%2Cd%2Ce%2Cf%2Cg%2Ch%2Ci%2Cj%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="differentiate_holopersona(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>differentiate_holopersona</strong>(a, b)
+
+        <a class="method-permalink" href="#differentiate_holopersona%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="discuss_history(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>discuss_history</strong>(a, b)
+
+        <a class="method-permalink" href="#discuss_history%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="dormatory(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>dormatory</strong>(a, b)
+
+        <a class="method-permalink" href="#dormatory%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="extract_persona(a,b,c)-class-method">
+      <div class="signature">
+        
+        def self.<strong>extract_persona</strong>(a, b, c)
+
+        <a class="method-permalink" href="#extract_persona%28a%2Cb%2Cc%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="false_information(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>false_information</strong>(a, b)
+
+        <a class="method-permalink" href="#false_information%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="false_invoice(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>false_invoice</strong>(a, b)
+
+        <a class="method-permalink" href="#false_invoice%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="fukin(d)-class-method">
+      <div class="signature">
+        
+        def self.<strong>fukin</strong>(d)
+
+        <a class="method-permalink" href="#fukin%28d%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="gehadisoneros(ab)-class-method">
+      <div class="signature">
+        
+        def self.<strong>gehadisoneros</strong>(a b)
+
+        <a class="method-permalink" href="#gehadisoneros%28ab%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Derived from &quot;gladius black&quot;, a mythological sword that absorbs all light.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="genkei(a)-class-method">
+      <div class="signature">
+        
+        def self.<strong>genkei</strong>(a)
+
+        <a class="method-permalink" href="#genkei%28a%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h1><a id="archetype-why-a-specific-symbol-happened." class="anchor" href="#archetype-why-a-specific-symbol-happened.">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Archetype why a specific symbol happened.</h1>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="graviteformee(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>graviteformee</strong>(a, b)
+
+        <a class="method-permalink" href="#graviteformee%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>to take abstract concepts and form them into a shape as if moved into a gravitic environment.
+forme de gravité</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="hono(f)-class-method">
+      <div class="signature">
+        
+        def self.<strong>hono</strong>(f)
+
+        <a class="method-permalink" href="#hono%28f%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="incongruisho(a,b,c)-class-method">
+      <div class="signature">
+        
+        def self.<strong>incongruisho</strong>(a, b, c)
+
+        <a class="method-permalink" href="#incongruisho%28a%2Cb%2Cc%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="is_back_same_size(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>is_back_same_size</strong>(a, b)
+
+        <a class="method-permalink" href="#is_back_same_size%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="jiko(a,b,c)-class-method">
+      <div class="signature">
+        
+        def self.<strong>jiko</strong>(a, b, c)
+
+        <a class="method-permalink" href="#jiko%28a%2Cb%2Cc%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h1><a id="ego-specific-people-what-they-think-of-and-how-to-do-it." class="anchor" href="#ego-specific-people-what-they-think-of-and-how-to-do-it.">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Ego specific people what they think of and how to do it.</h1>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="joker_the_babarbian(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>joker_the_babarbian</strong>(a, b)
+
+        <a class="method-permalink" href="#joker_the_babarbian%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="layer_contradiction(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>layer_contradiction</strong>(a, b)
+
+        <a class="method-permalink" href="#layer_contradiction%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>#########################################################################################
+Layered Contradiction                                   #
+#########################################################################################
+This DSL is for handling contradictions and descrepancies in datasets, using between   #
+that specified as A, and that specified as B, in order to evaluate what their          #
+their difference is.                                                                   #
+#########################################################################################</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="maisette_incongruisho(i,a,b,c)-class-method">
+      <div class="signature">
+        
+        def self.<strong>maisette_incongruisho</strong>(i, a, b, c)
+
+        <a class="method-permalink" href="#maisette_incongruisho%28i%2Ca%2Cb%2Cc%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>maisette_incongruisho(maisette(&quot;pomme&quot;, &quot;rouge&quot;), &quot;apple&quot;, &quot;the table&quot;, &quot;garbage can&quot;)</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="meet_friend(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>meet_friend</strong>(a, b)
+
+        <a class="method-permalink" href="#meet_friend%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="motif(e)-class-method">
+      <div class="signature">
+        
+        def self.<strong>motif</strong>(e)
+
+        <a class="method-permalink" href="#motif%28e%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="musee_comprime(a)-class-method">
+      <div class="signature">
+        
+        def self.<strong>musee_comprime</strong>(a)
+
+        <a class="method-permalink" href="#musee_comprime%28a%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h1><a id="museum-compression" class="anchor" href="#museum-compression">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Museum compression</h1>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="ne_musee_comprime(a)-class-method">
+      <div class="signature">
+        
+        def self.<strong>ne_musee_comprime</strong>(a)
+
+        <a class="method-permalink" href="#ne_musee_comprime%28a%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="ne_poupee_sassoir(a)-class-method">
+      <div class="signature">
+        
+        def self.<strong>ne_poupee_sassoir</strong>(a)
+
+        <a class="method-permalink" href="#ne_poupee_sassoir%28a%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h1><a id="instructing-a-doll-to-not-sit-down." class="anchor" href="#instructing-a-doll-to-not-sit-down.">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Instructing a doll to not sit down.</h1>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="necouchemujun(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>necouchemujun</strong>(a, b)
+
+        <a class="method-permalink" href="#necouchemujun%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Mitigate contradiction</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="necouchesogo(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>necouchesogo</strong>(a, b)
+
+        <a class="method-permalink" href="#necouchesogo%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Mitigate descrepancy</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="negehadisoneros(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>negehadisoneros</strong>(a, b)
+
+        <a class="method-permalink" href="#negehadisoneros%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>The space that which the black gladius once took up.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="negraviteformee(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>negraviteformee</strong>(a, b)
+
+        <a class="method-permalink" href="#negraviteformee%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="neincongruisho(a,b,c)-class-method">
+      <div class="signature">
+        
+        def self.<strong>neincongruisho</strong>(a, b, c)
+
+        <a class="method-permalink" href="#neincongruisho%28a%2Cb%2Cc%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>neincongruisho</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="nemotif(e)-class-method">
+      <div class="signature">
+        
+        def self.<strong>nemotif</strong>(e)
+
+        <a class="method-permalink" href="#nemotif%28e%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="nesabofensu(a)-class-method">
+      <div class="signature">
+        
+        def self.<strong>nesabofensu</strong>(a)
+
+        <a class="method-permalink" href="#nesabofensu%28a%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="nesaborakku(a)-class-method">
+      <div class="signature">
+        
+        def self.<strong>nesaborakku</strong>(a)
+
+        <a class="method-permalink" href="#nesaborakku%28a%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>The impact of knowledge transferred to a different domain.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="nesvaneguxixumos(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>nesvaneguxixumos</strong>(a, b)
+
+        <a class="method-permalink" href="#nesvaneguxixumos%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="netemps(c)-class-method">
+      <div class="signature">
+        
+        def self.<strong>netemps</strong>(c)
+
+        <a class="method-permalink" href="#netemps%28c%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="neunir(a,b,c)-class-method">
+      <div class="signature">
+        
+        def self.<strong>neunir</strong>(a, b, c)
+
+        <a class="method-permalink" href="#neunir%28a%2Cb%2Cc%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="nibuttai(b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>nibuttai</strong>(b)
+
+        <a class="method-permalink" href="#nibuttai%28b%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="nifukin(d)-class-method">
+      <div class="signature">
+        
+        def self.<strong>nifukin</strong>(d)
+
+        <a class="method-permalink" href="#nifukin%28d%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="nigenkei(a)-class-method">
+      <div class="signature">
+        
+        def self.<strong>nigenkei</strong>(a)
+
+        <a class="method-permalink" href="#nigenkei%28a%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="nightly_activities(a,b,c,d,e)-class-method">
+      <div class="signature">
+        
+        def self.<strong>nightly_activities</strong>(a, b, c, d, e)
+
+        <a class="method-permalink" href="#nightly_activities%28a%2Cb%2Cc%2Cd%2Ce%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="nihono(f)-class-method">
+      <div class="signature">
+        
+        def self.<strong>nihono</strong>(f)
+
+        <a class="method-permalink" href="#nihono%28f%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="nijiko(a,b,c)-class-method">
+      <div class="signature">
+        
+        def self.<strong>nijiko</strong>(a, b, c)
+
+        <a class="method-permalink" href="#nijiko%28a%2Cb%2Cc%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="ninom(a)-class-method">
+      <div class="signature">
+        
+        def self.<strong>ninom</strong>(a)
+
+        <a class="method-permalink" href="#ninom%28a%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="ninoremodei(a)-class-method">
+      <div class="signature">
+        
+        def self.<strong>ninoremodei</strong>(a)
+
+        <a class="method-permalink" href="#ninoremodei%28a%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>That impression of #{a} that has warped into a black expanse.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="nom(a)-class-method">
+      <div class="signature">
+        
+        def self.<strong>nom</strong>(a)
+
+        <a class="method-permalink" href="#nom%28a%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="noremodei(a)-class-method">
+      <div class="signature">
+        
+        def self.<strong>noremodei</strong>(a)
+
+        <a class="method-permalink" href="#noremodei%28a%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>That #{a} is warped into a black expanse.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="observe_wendigo_poodle(a,b,c)-class-method">
+      <div class="signature">
+        
+        def self.<strong>observe_wendigo_poodle</strong>(a, b, c)
+
+        <a class="method-permalink" href="#observe_wendigo_poodle%28a%2Cb%2Cc%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="park_car(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>park_car</strong>(a, b)
+
+        <a class="method-permalink" href="#park_car%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>#########################################################################################################
+Daily And Nightly Activities                                     #
+#########################################################################################################
+This documents daily and nightly activities with an agentic MC that the user instructs.       #
+#########################################################################################################</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="persona_select_item(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>persona_select_item</strong>(a, b)
+
+        <a class="method-permalink" href="#persona_select_item%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="poupee_sassoir(a)-class-method">
+      <div class="signature">
+        
+        def self.<strong>poupee_sassoir</strong>(a)
+
+        <a class="method-permalink" href="#poupee_sassoir%28a%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h1><a id="instructing-a-doll-to-sit-down." class="anchor" href="#instructing-a-doll-to-sit-down.">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Instructing a doll to sit down.</h1>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="sabofensu(a)-class-method">
+      <div class="signature">
+        
+        def self.<strong>sabofensu</strong>(a)
+
+        <a class="method-permalink" href="#sabofensu%28a%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h1><a id="derived-from-the-term-sabot-de-bois-and-fensu-in-japanese-indicates-a-lack-of-specific-opinion-about-ancient-artifacts." class="anchor" href="#derived-from-the-term-sabot-de-bois-and-fensu-in-japanese-indicates-a-lack-of-specific-opinion-about-ancient-artifacts.">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Derived from the term Sabot De Bois and Fensu in Japanese, indicates a lack of specific opinion about ancient artifacts.</h1>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="sabofensu_incongruisho(i,a,b,c)-class-method">
+      <div class="signature">
+        
+        def self.<strong>sabofensu_incongruisho</strong>(i, a, b, c)
+
+        <a class="method-permalink" href="#sabofensu_incongruisho%28i%2Ca%2Cb%2Cc%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="sabofensu_neincongruisho(i,a,b,c)-class-method">
+      <div class="signature">
+        
+        def self.<strong>sabofensu_neincongruisho</strong>(i, a, b, c)
+
+        <a class="method-permalink" href="#sabofensu_neincongruisho%28i%2Ca%2Cb%2Cc%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="saborakku(a)-class-method">
+      <div class="signature">
+        
+        def self.<strong>saborakku</strong>(a)
+
+        <a class="method-permalink" href="#saborakku%28a%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Rack of loosely tethered shoes represent moving knowledge to other domains.
+The #{a} must be taken from #{b} and relocated at #{c} and saved for later.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="saborakku_incongruisho(i,a,b,c)-class-method">
+      <div class="signature">
+        
+        def self.<strong>saborakku_incongruisho</strong>(i, a, b, c)
+
+        <a class="method-permalink" href="#saborakku_incongruisho%28i%2Ca%2Cb%2Cc%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="shared_restroom(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>shared_restroom</strong>(a, b)
+
+        <a class="method-permalink" href="#shared_restroom%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="sinon_incongruisho(i,a,b,c)-class-method">
+      <div class="signature">
+        
+        def self.<strong>sinon_incongruisho</strong>(i, a, b, c)
+
+        <a class="method-permalink" href="#sinon_incongruisho%28i%2Ca%2Cb%2Cc%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>sinon_incongruisho(maisette(&quot;pomme&quot;, &quot;rouge&quot;), &quot;apple&quot;, &quot;the table&quot;, &quot;garbage can&quot;)</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="soda_fountain(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>soda_fountain</strong>(a, b)
+
+        <a class="method-permalink" href="#soda_fountain%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="svaneguxixumos(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>svaneguxixumos</strong>(a, b)
+
+        <a class="method-permalink" href="#svaneguxixumos%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h1><a id="sangui-de-shiyuzumi-cinnabar-red-sumi-ink-laced-with-blood" class="anchor" href="#sangui-de-shiyuzumi-cinnabar-red-sumi-ink-laced-with-blood">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Sangui De Shiyuzumi -- Cinnabar red sumi ink laced with blood</h1>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="temps(c)-class-method">
+      <div class="signature">
+        
+        def self.<strong>temps</strong>(c)
+
+        <a class="method-permalink" href="#temps%28c%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="tug_at_raincoat(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>tug_at_raincoat</strong>(a, b)
+
+        <a class="method-permalink" href="#tug_at_raincoat%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="unir(a,b,c)-class-method">
+      <div class="signature">
+        
+        def self.<strong>unir</strong>(a, b, c)
+
+        <a class="method-permalink" href="#unir%28a%2Cb%2Cc%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h1><a id="unite-specific-people-at-a-time-and-place" class="anchor" href="#unite-specific-people-at-a-time-and-place">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Unite specific people at a time and place</h1>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+
+
+  
+
+  
+  <h2>
+    <a id="instance-method-detail" class="anchor" href="#instance-method-detail">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Instance Method Detail
+  </h2>
+  
+    <div class="entry-detail" id="saborakku_neincongruisho(i,a,b,c)-instance-method">
+      <div class="signature">
+        
+        def <strong>saborakku_neincongruisho</strong>(i, a, b, c)
+
+        <a class="method-permalink" href="#saborakku_neincongruisho%28i%2Ca%2Cb%2Cc%29-instance-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+
+
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="generator" content="Crystal Docs 1.21.0">
+<meta name="crystal_docs.project_version" content="0.0.1">
+<meta name="crystal_docs.project_name" content="nuebyte">
+
+
+
+<link href="../css/style.css" rel="stylesheet" type="text/css" />
+<script type="text/javascript" src="../js/doc.js"></script>
+
+  <meta name="repository-name" content="nuebyte">
+  <title>Obelisk::DataRecycling - nuebyte 0.0.1</title>
+  <script type="text/javascript">
+    CrystalDocs.base_path = "../";
+  </script>
+</head>
+<body>
+
+<svg class="hidden">
+  <symbol id="octicon-link" viewBox="0 0 16 16">
+    <path fill="currentColor" fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+  </symbol>
+</svg>
+<input type="checkbox" id="sidebar-btn">
+<label for="sidebar-btn" id="sidebar-btn-label">
+  <svg class="open" xmlns="http://www.w3.org/2000/svg" height="2em" width="2em" viewBox="0 0 512 512"><title>Open Sidebar</title><path fill="currentColor" d="M80 96v64h352V96H80zm0 112v64h352v-64H80zm0 112v64h352v-64H80z"></path></svg>
+  <svg class="close" xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 512 512"><title>Close Sidebar</title><path fill="currentColor" d="m118.6 73.4-45.2 45.2L210.7 256 73.4 393.4l45.2 45.2L256 301.3l137.4 137.3 45.2-45.2L301.3 256l137.3-137.4-45.2-45.2L256 210.7Z"></path></svg>
+</label>
+<div class="sidebar">
+  <div class="sidebar-header">
+    <div class="search-box">
+      <input type="search" class="search-input" placeholder="Search..." spellcheck="false" aria-label="Search">
+    </div>
+
+    <div class="project-summary">
+      <h1 class="project-name">
+        <a href="../index.html">
+          nuebyte
+        </a>
+      </h1>
+
+      <span class="project-version">
+        0.0.1
+      </span>
+    </div>
+  </div>
+
+  <div class="search-results hidden">
+    <ul class="search-list"></ul>
+  </div>
+
+  <div class="types-list">
+    <ul>
+  
+  <li class=" " data-id="nuebyte/toplevel" data-name="top level namespace">
+      <a href="../toplevel.html">Top Level Namespace</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/ComplexSimulations" data-name="complexsimulations">
+      <a href="../ComplexSimulations.html">ComplexSimulations</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/Filters" data-name="filters">
+      <a href="../Filters.html">Filters</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/FloorPlanPredictions" data-name="floorplanpredictions">
+      <a href="../FloorPlanPredictions.html">FloorPlanPredictions</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/Globals" data-name="globals">
+      <a href="../Globals.html">Globals</a>
+      
+    </li>
+  
+  <li class="parent " data-id="nuebyte/LegacyDSL" data-name="legacydsl">
+      <a href="../LegacyDSL.html">LegacyDSL</a>
+      
+        <ul>
+  
+  <li class=" " data-id="nuebyte/LegacyDSL/Cerberus" data-name="legacydsl::cerberus">
+      <a href="../LegacyDSL/Cerberus.html">Cerberus</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/LegacyDSL/EnemyTracking" data-name="legacydsl::enemytracking">
+      <a href="../LegacyDSL/EnemyTracking.html">EnemyTracking</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/LegacyDSL/Investigatif" data-name="legacydsl::investigatif">
+      <a href="../LegacyDSL/Investigatif.html">Investigatif</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/LegacyDSL/PlayerTracking" data-name="legacydsl::playertracking">
+      <a href="../LegacyDSL/PlayerTracking.html">PlayerTracking</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/MatrixTypes" data-name="matrixtypes">
+      <a href="../MatrixTypes.html">MatrixTypes</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/Metadoc" data-name="metadoc">
+      <a href="../Metadoc.html">Metadoc</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/MetricsOfAnalyticIncrementDiagnostics" data-name="metricsofanalyticincrementdiagnostics">
+      <a href="../MetricsOfAnalyticIncrementDiagnostics.html">MetricsOfAnalyticIncrementDiagnostics</a>
+      
+    </li>
+  
+  <li class="parent " data-id="nuebyte/Nehangyaku" data-name="nehangyaku">
+      <a href="../Nehangyaku.html">Nehangyaku</a>
+      
+        <ul>
+  
+  <li class=" " data-id="nuebyte/Nehangyaku/Daemonology" data-name="nehangyaku::daemonology">
+      <a href="../Nehangyaku/Daemonology.html">Daemonology</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/Nehangyaku/DietyCurse" data-name="nehangyaku::dietycurse">
+      <a href="../Nehangyaku/DietyCurse.html">DietyCurse</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/Nehangyaku/DietyPower" data-name="nehangyaku::dietypower">
+      <a href="../Nehangyaku/DietyPower.html">DietyPower</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/Nehangyaku/Numerologique" data-name="nehangyaku::numerologique">
+      <a href="../Nehangyaku/Numerologique.html">Numerologique</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/Nehangyaku/Worship" data-name="nehangyaku::worship">
+      <a href="../Nehangyaku/Worship.html">Worship</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class="parent open current" data-id="nuebyte/Obelisk" data-name="obelisk">
+      <a href="../Obelisk.html">Obelisk</a>
+      
+        <ul>
+  
+  <li class=" current" data-id="nuebyte/Obelisk/DataRecycling" data-name="obelisk::datarecycling">
+      <a href="../Obelisk/DataRecycling.html">DataRecycling</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/Obelisk/Language" data-name="obelisk::language">
+      <a href="../Obelisk/Language.html">Language</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/Obelisk/UnitRecycling" data-name="obelisk::unitrecycling">
+      <a href="../Obelisk/UnitRecycling.html">UnitRecycling</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/ReinforcementStructures" data-name="reinforcementstructures">
+      <a href="../ReinforcementStructures.html">ReinforcementStructures</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/SelectorTypes" data-name="selectortypes">
+      <a href="../SelectorTypes.html">SelectorTypes</a>
+      
+    </li>
+  
+  <li class=" " data-id="nuebyte/TreeStructure" data-name="treestructure">
+      <a href="../TreeStructure.html">TreeStructure</a>
+      
+    </li>
+  
+</ul>
+
+  </div>
+</div>
+
+
+<div class="main-content">
+<h1 class="type-name">
+
+  <span class="kind">
+    class
+  </span> Obelisk::<wbr>DataRecycling
+
+</h1>
+
+
+  <ul class="superclass-hierarchy"><li class="superclass"><a href="../Obelisk/DataRecycling.html">Obelisk::DataRecycling</a></li><li class="superclass">Reference</li><li class="superclass">Object</li></ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2>
+    <a id="defined-in" class="anchor" href="#defined-in">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Defined in:
+  </h2>
+  
+    
+      nuebyte.cr
+    
+    <br/>
+  
+
+
+
+
+
+  
+
+  
+  <h2>
+    <a id="class-method-summary" class="anchor" href="#class-method-summary">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Class Method Summary
+  </h2>
+  <ul class="list-summary">
+    
+      <li class="entry-summary">
+        <a href="#age_comparison%28current_year%2Cage_historical%2Cspecific_event%29-class-method" class="signature"><strong>.age_comparison</strong>(current_year, age_historical, specific_event)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#chopstick%28deceased_process%2Carchive_name%29-class-method" class="signature"><strong>.chopstick</strong>(deceased_process, archive_name)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#four_plot_burial%28father%2Cmother%2Cbrother%2Csister%29-class-method" class="signature"><strong>.four_plot_burial</strong>(father, mother, brother, sister)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#obelisk%28old_data%29-class-method" class="signature"><strong>.obelisk</strong>(old_data)</a>
+        
+          <div class="summary"><p>################################################################################################################                                                Memoricimetiere                                                # ################################################################################################################</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#obelisk_script%28old_data%29-class-method" class="signature"><strong>.obelisk_script</strong>(old_data)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#obelisk_shell%28old_data%29-class-method" class="signature"><strong>.obelisk_shell</strong>(old_data)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#scatter_ashes-class-method" class="signature"><strong>.scatter_ashes</strong></a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#scatter_four_ashes-class-method" class="signature"><strong>.scatter_four_ashes</strong></a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#scatter_script%28file_limit%29-class-method" class="signature"><strong>.scatter_script</strong>(file_limit)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#scatter_shells-class-method" class="signature"><strong>.scatter_shells</strong></a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#scatter_three_ashes-class-method" class="signature"><strong>.scatter_three_ashes</strong></a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#three_plot_burial%28father%2Cmother%2Cchild%29-class-method" class="signature"><strong>.three_plot_burial</strong>(father, mother, child)</a>
+        
+          <div class="summary"><h1><a id="group-burial" class="anchor" href="#group-burial">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Group Burial</h1></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#yonagumi%28current_year%2Cspecific_event%29-class-method" class="signature"><strong>.yonagumi</strong>(current_year, specific_event)</a>
+        
+      </li>
+    
+  </ul>
+
+
+  
+
+  
+
+
+  <div class="methods-inherited">
+    
+      
+
+
+      
+
+
+      
+
+
+      
+
+
+    
+      
+
+
+      
+
+
+      
+
+
+      
+
+
+    
+  </div>
+
+  
+
+  
+  <h2>
+    <a id="class-method-detail" class="anchor" href="#class-method-detail">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Class Method Detail
+  </h2>
+  
+    <div class="entry-detail" id="age_comparison(current_year,age_historical,specific_event)-class-method">
+      <div class="signature">
+        
+        def self.<strong>age_comparison</strong>(current_year, age_historical, specific_event)
+
+        <a class="method-permalink" href="#age_comparison%28current_year%2Cage_historical%2Cspecific_event%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="chopstick(deceased_process,archive_name)-class-method">
+      <div class="signature">
+        
+        def self.<strong>chopstick</strong>(deceased_process, archive_name)
+
+        <a class="method-permalink" href="#chopstick%28deceased_process%2Carchive_name%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="four_plot_burial(father,mother,brother,sister)-class-method">
+      <div class="signature">
+        
+        def self.<strong>four_plot_burial</strong>(father, mother, brother, sister)
+
+        <a class="method-permalink" href="#four_plot_burial%28father%2Cmother%2Cbrother%2Csister%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="obelisk(old_data)-class-method">
+      <div class="signature">
+        
+        def self.<strong>obelisk</strong>(old_data)
+
+        <a class="method-permalink" href="#obelisk%28old_data%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>################################################################################################################
+Memoricimetiere                                                #
+################################################################################################################</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="obelisk_script(old_data)-class-method">
+      <div class="signature">
+        
+        def self.<strong>obelisk_script</strong>(old_data)
+
+        <a class="method-permalink" href="#obelisk_script%28old_data%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="obelisk_shell(old_data)-class-method">
+      <div class="signature">
+        
+        def self.<strong>obelisk_shell</strong>(old_data)
+
+        <a class="method-permalink" href="#obelisk_shell%28old_data%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="scatter_ashes-class-method">
+      <div class="signature">
+        
+        def self.<strong>scatter_ashes</strong>
+
+        <a class="method-permalink" href="#scatter_ashes-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="scatter_four_ashes-class-method">
+      <div class="signature">
+        
+        def self.<strong>scatter_four_ashes</strong>
+
+        <a class="method-permalink" href="#scatter_four_ashes-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="scatter_script(file_limit)-class-method">
+      <div class="signature">
+        
+        def self.<strong>scatter_script</strong>(file_limit)
+
+        <a class="method-permalink" href="#scatter_script%28file_limit%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="scatter_shells-class-method">
+      <div class="signature">
+        
+        def self.<strong>scatter_shells</strong>
+
+        <a class="method-permalink" href="#scatter_shells-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="scatter_three_ashes-class-method">
+      <div class="signature">
+        
+        def self.<strong>scatter_three_ashes</strong>
+
+        <a class="method-permalink" href="#scatter_three_ashes-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="three_plot_burial(father,mother,child)-class-method">
+      <div class="signature">
+        
+        def self.<strong>three_plot_burial</strong>(father, mother, child)
+
+        <a class="method-permalink" href="#three_plot_burial%28father%2Cmother%2Cchild%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h1><a id="group-burial" class="anchor" href="#group-burial">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Group Burial</h1>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="yonagumi(current_year,specific_event)-class-method">
+      <div class="signature">
+        
+        def self.<strong>yonagumi</strong>(current_year, specific_event)
+
+        <a class="method-permalink" href="#yonagumi%28current_year%2Cspecific_event%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+
+
+  
+
+  
+
+
+</div>
+
+</body>
+</html>

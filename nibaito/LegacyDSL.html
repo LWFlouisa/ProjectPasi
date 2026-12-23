@@ -1,0 +1,1366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="generator" content="Crystal Docs 1.21.0">
+<meta name="crystal_docs.project_version" content="0.0.1">
+<meta name="crystal_docs.project_name" content="nibaito">
+
+
+
+<link href="css/style.css" rel="stylesheet" type="text/css" />
+<script type="text/javascript" src="js/doc.js"></script>
+
+  <meta name="repository-name" content="nibaito">
+  <title>LegacyDSL - nibaito 0.0.1</title>
+  <script type="text/javascript">
+    CrystalDocs.base_path = "";
+  </script>
+</head>
+<body>
+
+<svg class="hidden">
+  <symbol id="octicon-link" viewBox="0 0 16 16">
+    <path fill="currentColor" fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
+  </symbol>
+</svg>
+<input type="checkbox" id="sidebar-btn">
+<label for="sidebar-btn" id="sidebar-btn-label">
+  <svg class="open" xmlns="http://www.w3.org/2000/svg" height="2em" width="2em" viewBox="0 0 512 512"><title>Open Sidebar</title><path fill="currentColor" d="M80 96v64h352V96H80zm0 112v64h352v-64H80zm0 112v64h352v-64H80z"></path></svg>
+  <svg class="close" xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 512 512"><title>Close Sidebar</title><path fill="currentColor" d="m118.6 73.4-45.2 45.2L210.7 256 73.4 393.4l45.2 45.2L256 301.3l137.4 137.3 45.2-45.2L301.3 256l137.3-137.4-45.2-45.2L256 210.7Z"></path></svg>
+</label>
+<div class="sidebar">
+  <div class="sidebar-header">
+    <div class="search-box">
+      <input type="search" class="search-input" placeholder="Search..." spellcheck="false" aria-label="Search">
+    </div>
+
+    <div class="project-summary">
+      <h1 class="project-name">
+        <a href="index.html">
+          nibaito
+        </a>
+      </h1>
+
+      <span class="project-version">
+        0.0.1
+      </span>
+    </div>
+  </div>
+
+  <div class="search-results hidden">
+    <ul class="search-list"></ul>
+  </div>
+
+  <div class="types-list">
+    <ul>
+  
+  <li class=" " data-id="nibaito/toplevel" data-name="top level namespace">
+      <a href="toplevel.html">Top Level Namespace</a>
+      
+    </li>
+  
+  <li class=" " data-id="nibaito/EmpilationCommandStructure" data-name="empilationcommandstructure">
+      <a href="EmpilationCommandStructure.html">EmpilationCommandStructure</a>
+      
+    </li>
+  
+  <li class=" " data-id="nibaito/FloorPlanPredictions" data-name="floorplanpredictions">
+      <a href="FloorPlanPredictions.html">FloorPlanPredictions</a>
+      
+    </li>
+  
+  <li class=" current" data-id="nibaito/LegacyDSL" data-name="legacydsl">
+      <a href="LegacyDSL.html">LegacyDSL</a>
+      
+    </li>
+  
+  <li class=" " data-id="nibaito/LegacyML" data-name="legacyml">
+      <a href="LegacyML.html">LegacyML</a>
+      
+    </li>
+  
+  <li class=" " data-id="nibaito/LesMonofides" data-name="lesmonofides">
+      <a href="LesMonofides.html">LesMonofides</a>
+      
+    </li>
+  
+  <li class=" " data-id="nibaito/MatrixTypes" data-name="matrixtypes">
+      <a href="MatrixTypes.html">MatrixTypes</a>
+      
+    </li>
+  
+  <li class="parent " data-id="nibaito/NibaitoBajongestion" data-name="nibaitobajongestion">
+      <a href="NibaitoBajongestion.html">NibaitoBajongestion</a>
+      
+        <ul>
+  
+  <li class=" " data-id="nibaito/NibaitoBajongestion/Bajoneuf" data-name="nibaitobajongestion::bajoneuf">
+      <a href="NibaitoBajongestion/Bajoneuf.html">Bajoneuf</a>
+      
+    </li>
+  
+  <li class=" " data-id="nibaito/NibaitoBajongestion/Biferquer" data-name="nibaitobajongestion::biferquer">
+      <a href="NibaitoBajongestion/Biferquer.html">Biferquer</a>
+      
+    </li>
+  
+  <li class=" " data-id="nibaito/NibaitoBajongestion/CourantAnnuaire" data-name="nibaitobajongestion::courantannuaire">
+      <a href="NibaitoBajongestion/CourantAnnuaire.html">CourantAnnuaire</a>
+      
+    </li>
+  
+  <li class=" " data-id="nibaito/NibaitoBajongestion/Norovagu" data-name="nibaitobajongestion::norovagu">
+      <a href="NibaitoBajongestion/Norovagu.html">Norovagu</a>
+      
+    </li>
+  
+  <li class=" " data-id="nibaito/NibaitoBajongestion/Omevague" data-name="nibaitobajongestion::omevague">
+      <a href="NibaitoBajongestion/Omevague.html">Omevague</a>
+      
+    </li>
+  
+  <li class=" " data-id="nibaito/NibaitoBajongestion/Tabuma" data-name="nibaitobajongestion::tabuma">
+      <a href="NibaitoBajongestion/Tabuma.html">Tabuma</a>
+      
+    </li>
+  
+  <li class=" " data-id="nibaito/NibaitoBajongestion/Tabuvagu" data-name="nibaitobajongestion::tabuvagu">
+      <a href="NibaitoBajongestion/Tabuvagu.html">Tabuvagu</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class="parent " data-id="nibaito/NibaitoExtensions" data-name="nibaitoextensions">
+      <a href="NibaitoExtensions.html">NibaitoExtensions</a>
+      
+        <ul>
+  
+  <li class=" " data-id="nibaito/NibaitoExtensions/AnalytiqueDSL" data-name="nibaitoextensions::analytiquedsl">
+      <a href="NibaitoExtensions/AnalytiqueDSL.html">AnalytiqueDSL</a>
+      
+    </li>
+  
+  <li class=" " data-id="nibaito/NibaitoExtensions/LinguaFranca" data-name="nibaitoextensions::linguafranca">
+      <a href="NibaitoExtensions/LinguaFranca.html">LinguaFranca</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class="parent " data-id="nibaito/NibaitoLanguage" data-name="nibaitolanguage">
+      <a href="NibaitoLanguage.html">NibaitoLanguage</a>
+      
+        <ul>
+  
+  <li class="parent " data-id="nibaito/NibaitoLanguage/SuccessorDSL" data-name="nibaitolanguage::successordsl">
+      <a href="NibaitoLanguage/SuccessorDSL.html">SuccessorDSL</a>
+      
+        <ul>
+  
+  <li class=" " data-id="nibaito/NibaitoLanguage/SuccessorDSL/FrenchLanguage" data-name="nibaitolanguage::successordsl::frenchlanguage">
+      <a href="NibaitoLanguage/SuccessorDSL/FrenchLanguage.html">FrenchLanguage</a>
+      
+    </li>
+  
+  <li class=" " data-id="nibaito/NibaitoLanguage/SuccessorDSL/PrintingMaths" data-name="nibaitolanguage::successordsl::printingmaths">
+      <a href="NibaitoLanguage/SuccessorDSL/PrintingMaths.html">PrintingMaths</a>
+      
+    </li>
+  
+  <li class=" " data-id="nibaito/NibaitoLanguage/SuccessorDSL/PrintingText" data-name="nibaitolanguage::successordsl::printingtext">
+      <a href="NibaitoLanguage/SuccessorDSL/PrintingText.html">PrintingText</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class="parent " data-id="nibaito/Obelisk" data-name="obelisk">
+      <a href="Obelisk.html">Obelisk</a>
+      
+        <ul>
+  
+  <li class=" " data-id="nibaito/Obelisk/DataRecycling" data-name="obelisk::datarecycling">
+      <a href="Obelisk/DataRecycling.html">DataRecycling</a>
+      
+    </li>
+  
+  <li class=" " data-id="nibaito/Obelisk/ObeliskNibaito" data-name="obelisk::obelisknibaito">
+      <a href="Obelisk/ObeliskNibaito.html">ObeliskNibaito</a>
+      
+    </li>
+  
+  <li class=" " data-id="nibaito/Obelisk/UnitRecycling" data-name="obelisk::unitrecycling">
+      <a href="Obelisk/UnitRecycling.html">UnitRecycling</a>
+      
+    </li>
+  
+</ul>
+
+      
+    </li>
+  
+  <li class=" " data-id="nibaito/ReinforcementStructures" data-name="reinforcementstructures">
+      <a href="ReinforcementStructures.html">ReinforcementStructures</a>
+      
+    </li>
+  
+  <li class=" " data-id="nibaito/SelectorTypes" data-name="selectortypes">
+      <a href="SelectorTypes.html">SelectorTypes</a>
+      
+    </li>
+  
+  <li class=" " data-id="nibaito/TreeStructure" data-name="treestructure">
+      <a href="TreeStructure.html">TreeStructure</a>
+      
+    </li>
+  
+</ul>
+
+  </div>
+</div>
+
+
+<div class="main-content">
+<h1 class="type-name">
+
+  <span class="kind">
+    class
+  </span> LegacyDSL
+
+</h1>
+
+
+  <ul class="superclass-hierarchy"><li class="superclass"><a href="LegacyDSL.html">LegacyDSL</a></li><li class="superclass">Reference</li><li class="superclass">Object</li></ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2>
+    <a id="defined-in" class="anchor" href="#defined-in">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Defined in:
+  </h2>
+  
+    
+      nibaito.cr
+    
+    <br/>
+  
+
+
+
+
+
+  
+
+  
+  <h2>
+    <a id="class-method-summary" class="anchor" href="#class-method-summary">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Class Method Summary
+  </h2>
+  <ul class="list-summary">
+    
+      <li class="entry-summary">
+        <a href="#add%28fn%2Csn%29-class-method" class="signature"><strong>.add</strong>(fn, sn)</a>
+        
+          <div class="summary"><h1><a id="basic-math" class="anchor" href="#basic-math">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Basic Math</h1></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#arr%28a%2Cb%2Cc%29-class-method" class="signature"><strong>.arr</strong>(a, b, c)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#cath%28symbol%2Cdescription%2Coffset%29-class-method" class="signature"><strong>.cath</strong>(symbol, description, offset)</a>
+        
+          <div class="summary"><p>Create affichage tete haute</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#cette%28noun%2Ccolor%29-class-method" class="signature"><strong>.cette</strong>(noun, color)</a>
+        
+          <div class="summary"><h1><a id="contrastif" class="anchor" href="#contrastif">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Contrastif</h1></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#col%28a%2Cb%2Cc%29-class-method" class="signature"><strong>.col</strong>(a, b, c)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#cvo%28probability%2Cfrom_one%29-class-method" class="signature"><strong>.cvo</strong>(probability, from_one)</a>
+        
+          <div class="summary"><h2><a id="convert-probability-to-odds" class="anchor" href="#convert-probability-to-odds">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Convert probability to odds</h2></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#div%28fn%2Csn%29-class-method" class="signature"><strong>.div</strong>(fn, sn)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#enc%28input%29-class-method" class="signature"><strong>.enc</strong>(input)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#enclg%28input%29-class-method" class="signature"><strong>.enclg</strong>(input)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#expo%28fn%2Csn%29-class-method" class="signature"><strong>.expo</strong>(fn, sn)</a>
+        
+          <div class="summary"><h1><a id="complex-math" class="anchor" href="#complex-math">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Complex Math</h1></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#gcb%28bit_size%29-class-method" class="signature"><strong>.gcb</strong>(bit_size)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#gcc%28bit_size%2Cchannel_count%29-class-method" class="signature"><strong>.gcc</strong>(bit_size, channel_count)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#lim%28a%2Cb%29-class-method" class="signature"><strong>.lim</strong>(a, b)</a>
+        
+          <div class="summary"><h1><a id="liminal-selector" class="anchor" href="#liminal-selector">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Liminal Selector</h1></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#liste%28%2Aindices%29-class-method" class="signature"><strong>.liste</strong>(*indices)</a>
+        
+          <div class="summary"><h1><a id="lists" class="anchor" href="#lists">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Lists</h1></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#mais%28third_noun%29-class-method" class="signature"><strong>.mais</strong>(third_noun)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#maisette%28noun%2Ccolor%29-class-method" class="signature"><strong>.maisette</strong>(noun, color)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#matrice%28a%2Cb%2Cc%29-class-method" class="signature"><strong>.matrice</strong>(a, b, c)</a>
+        
+          <div class="summary"><h1><a id="matrice" class="anchor" href="#matrice">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Matrice</h1></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#mod%28fn%2Csn%29-class-method" class="signature"><strong>.mod</strong>(fn, sn)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#mpxg%28string%2Ccolor%29-class-method" class="signature"><strong>.mpxg</strong>(string, color)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#mpxn%28string%2Ccolor%29-class-method" class="signature"><strong>.mpxn</strong>(string, color)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#mul%28fn%2Csn%29-class-method" class="signature"><strong>.mul</strong>(fn, sn)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#ne%28first_noun%2Csecond_noun%29-class-method" class="signature"><strong>.ne</strong>(first_noun, second_noun)</a>
+        
+          <div class="summary"><h1><a id="negation-logic" class="anchor" href="#negation-logic">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Negation Logic</h1></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#ntupeo%28o%2Cs%2Cv%29-class-method" class="signature"><strong>.ntupeo</strong>(o, s, v)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#ntupes%28s%2Co%2Cv%29-class-method" class="signature"><strong>.ntupes</strong>(s, o, v)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#ntupev%28v%2Co%2Cs%29-class-method" class="signature"><strong>.ntupev</strong>(v, o, s)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#num_color%28r%2Cg%2Cb%29-class-method" class="signature"><strong>.num_color</strong>(r, g, b)</a>
+        
+          <div class="summary"><h1><a id="number-color" class="anchor" href="#number-color">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Number Color</h1></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#osv%28o%2Cs%2Cv%29-class-method" class="signature"><strong>.osv</strong>(o, s, v)</a>
+        
+          <div class="summary"><h1><a id="basic-grammar" class="anchor" href="#basic-grammar">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Basic Grammar</h1></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#pgramo%28o%2Cs%2Cv%29-class-method" class="signature"><strong>.pgramo</strong>(o, s, v)</a>
+        
+          <div class="summary"><h1><a id="specialized-types" class="anchor" href="#specialized-types">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Specialized Types</h1></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#pgrams%28s%2Co%2Cv%29-class-method" class="signature"><strong>.pgrams</strong>(s, o, v)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#pgramv%28v%2Co%2Cs%29-class-method" class="signature"><strong>.pgramv</strong>(v, o, s)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#phoneme_color%28r%2Cg%2Cb%29-class-method" class="signature"><strong>.phoneme_color</strong>(r, g, b)</a>
+        
+          <div class="summary"><h1><a id="phoneme-color" class="anchor" href="#phoneme-color">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Phoneme Color</h1></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#plure%28enemy_name%2Cplayer%29-class-method" class="signature"><strong>.plure</strong>(enemy_name, player)</a>
+        
+          <div class="summary"><h1><a id="enemy-mechanics" class="anchor" href="#enemy-mechanics">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Enemy Mechanics</h1></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#pstun%28enemy_name%2Cplayer%29-class-method" class="signature"><strong>.pstun</strong>(enemy_name, player)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#ptrap%28enemy_name%2Cplayer%2Clocation%29-class-method" class="signature"><strong>.ptrap</strong>(enemy_name, player, location)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#row%28a%2Cb%2Cc%29-class-method" class="signature"><strong>.row</strong>(a, b, c)</a>
+        
+          <div class="summary"><h2><a id="selectors" class="anchor" href="#selectors">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Selectors</h2></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#sinon%28noun%2Cc1%2Cc2%2Cc3%29-class-method" class="signature"><strong>.sinon</strong>(noun, c1, c2, c3)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#sov%28s%2Co%2Cv%29-class-method" class="signature"><strong>.sov</strong>(s, o, v)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#sub%28fn%2Csn%29-class-method" class="signature"><strong>.sub</strong>(fn, sn)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#vos%28v%2Co%2Cs%29-class-method" class="signature"><strong>.vos</strong>(v, o, s)</a>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#vso%28v%2Co%2Cs%29-class-method" class="signature"><strong>.vso</strong>(v, o, s)</a>
+        
+          <div class="summary"><h1><a id="uncertain-use" class="anchor" href="#uncertain-use">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Uncertain Use</h1></div>
+        
+      </li>
+    
+  </ul>
+
+
+  
+  <h2>
+    <a id="macro-summary" class="anchor" href="#macro-summary">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Macro Summary
+  </h2>
+  <ul class="list-summary">
+    
+      <li class="entry-summary">
+        <a href="#define_method%28name%2Ccontent%29-macro" class="signature"><strong>define_method</strong>(name, content)</a>
+        
+      </li>
+    
+  </ul>
+
+
+  
+
+
+  <div class="methods-inherited">
+    
+      
+
+
+      
+
+
+      
+
+
+      
+
+
+    
+      
+
+
+      
+
+
+      
+
+
+      
+
+
+    
+  </div>
+
+  
+
+  
+  <h2>
+    <a id="class-method-detail" class="anchor" href="#class-method-detail">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Class Method Detail
+  </h2>
+  
+    <div class="entry-detail" id="add(fn,sn)-class-method">
+      <div class="signature">
+        
+        def self.<strong>add</strong>(fn, sn)
+
+        <a class="method-permalink" href="#add%28fn%2Csn%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h1><a id="basic-math" class="anchor" href="#basic-math">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Basic Math</h1>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="arr(a,b,c)-class-method">
+      <div class="signature">
+        
+        def self.<strong>arr</strong>(a, b, c)
+
+        <a class="method-permalink" href="#arr%28a%2Cb%2Cc%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="cath(symbol,description,offset)-class-method">
+      <div class="signature">
+        
+        def self.<strong>cath</strong>(symbol, description, offset)
+
+        <a class="method-permalink" href="#cath%28symbol%2Cdescription%2Coffset%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Create affichage tete haute</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="cette(noun,color)-class-method">
+      <div class="signature">
+        
+        def self.<strong>cette</strong>(noun, color)
+
+        <a class="method-permalink" href="#cette%28noun%2Ccolor%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h1><a id="contrastif" class="anchor" href="#contrastif">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Contrastif</h1>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="col(a,b,c)-class-method">
+      <div class="signature">
+        
+        def self.<strong>col</strong>(a, b, c)
+
+        <a class="method-permalink" href="#col%28a%2Cb%2Cc%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="cvo(probability,from_one)-class-method">
+      <div class="signature">
+        
+        def self.<strong>cvo</strong>(probability, from_one)
+
+        <a class="method-permalink" href="#cvo%28probability%2Cfrom_one%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h2><a id="convert-probability-to-odds" class="anchor" href="#convert-probability-to-odds">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Convert probability to odds</h2>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="div(fn,sn)-class-method">
+      <div class="signature">
+        
+        def self.<strong>div</strong>(fn, sn)
+
+        <a class="method-permalink" href="#div%28fn%2Csn%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="enc(input)-class-method">
+      <div class="signature">
+        
+        def self.<strong>enc</strong>(input)
+
+        <a class="method-permalink" href="#enc%28input%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="enclg(input)-class-method">
+      <div class="signature">
+        
+        def self.<strong>enclg</strong>(input)
+
+        <a class="method-permalink" href="#enclg%28input%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="expo(fn,sn)-class-method">
+      <div class="signature">
+        
+        def self.<strong>expo</strong>(fn, sn)
+
+        <a class="method-permalink" href="#expo%28fn%2Csn%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h1><a id="complex-math" class="anchor" href="#complex-math">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Complex Math</h1>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="gcb(bit_size)-class-method">
+      <div class="signature">
+        
+        def self.<strong>gcb</strong>(bit_size)
+
+        <a class="method-permalink" href="#gcb%28bit_size%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="gcc(bit_size,channel_count)-class-method">
+      <div class="signature">
+        
+        def self.<strong>gcc</strong>(bit_size, channel_count)
+
+        <a class="method-permalink" href="#gcc%28bit_size%2Cchannel_count%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="lim(a,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>lim</strong>(a, b)
+
+        <a class="method-permalink" href="#lim%28a%2Cb%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h1><a id="liminal-selector" class="anchor" href="#liminal-selector">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Liminal Selector</h1>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="liste(*indices)-class-method">
+      <div class="signature">
+        
+        def self.<strong>liste</strong>(*indices)
+
+        <a class="method-permalink" href="#liste%28%2Aindices%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h1><a id="lists" class="anchor" href="#lists">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Lists</h1>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="mais(third_noun)-class-method">
+      <div class="signature">
+        
+        def self.<strong>mais</strong>(third_noun)
+
+        <a class="method-permalink" href="#mais%28third_noun%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="maisette(noun,color)-class-method">
+      <div class="signature">
+        
+        def self.<strong>maisette</strong>(noun, color)
+
+        <a class="method-permalink" href="#maisette%28noun%2Ccolor%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="matrice(a,b,c)-class-method">
+      <div class="signature">
+        
+        def self.<strong>matrice</strong>(a, b, c)
+
+        <a class="method-permalink" href="#matrice%28a%2Cb%2Cc%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h1><a id="matrice" class="anchor" href="#matrice">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Matrice</h1>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="mod(fn,sn)-class-method">
+      <div class="signature">
+        
+        def self.<strong>mod</strong>(fn, sn)
+
+        <a class="method-permalink" href="#mod%28fn%2Csn%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="mpxg(string,color)-class-method">
+      <div class="signature">
+        
+        def self.<strong>mpxg</strong>(string, color)
+
+        <a class="method-permalink" href="#mpxg%28string%2Ccolor%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="mpxn(string,color)-class-method">
+      <div class="signature">
+        
+        def self.<strong>mpxn</strong>(string, color)
+
+        <a class="method-permalink" href="#mpxn%28string%2Ccolor%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="mul(fn,sn)-class-method">
+      <div class="signature">
+        
+        def self.<strong>mul</strong>(fn, sn)
+
+        <a class="method-permalink" href="#mul%28fn%2Csn%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="ne(first_noun,second_noun)-class-method">
+      <div class="signature">
+        
+        def self.<strong>ne</strong>(first_noun, second_noun)
+
+        <a class="method-permalink" href="#ne%28first_noun%2Csecond_noun%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h1><a id="negation-logic" class="anchor" href="#negation-logic">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Negation Logic</h1>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="ntupeo(o,s,v)-class-method">
+      <div class="signature">
+        
+        def self.<strong>ntupeo</strong>(o, s, v)
+
+        <a class="method-permalink" href="#ntupeo%28o%2Cs%2Cv%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="ntupes(s,o,v)-class-method">
+      <div class="signature">
+        
+        def self.<strong>ntupes</strong>(s, o, v)
+
+        <a class="method-permalink" href="#ntupes%28s%2Co%2Cv%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="ntupev(v,o,s)-class-method">
+      <div class="signature">
+        
+        def self.<strong>ntupev</strong>(v, o, s)
+
+        <a class="method-permalink" href="#ntupev%28v%2Co%2Cs%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="num_color(r,g,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>num_color</strong>(r, g, b)
+
+        <a class="method-permalink" href="#num_color%28r%2Cg%2Cb%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h1><a id="number-color" class="anchor" href="#number-color">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Number Color</h1>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="osv(o,s,v)-class-method">
+      <div class="signature">
+        
+        def self.<strong>osv</strong>(o, s, v)
+
+        <a class="method-permalink" href="#osv%28o%2Cs%2Cv%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h1><a id="basic-grammar" class="anchor" href="#basic-grammar">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Basic Grammar</h1>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="pgramo(o,s,v)-class-method">
+      <div class="signature">
+        
+        def self.<strong>pgramo</strong>(o, s, v)
+
+        <a class="method-permalink" href="#pgramo%28o%2Cs%2Cv%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h1><a id="specialized-types" class="anchor" href="#specialized-types">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Specialized Types</h1>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="pgrams(s,o,v)-class-method">
+      <div class="signature">
+        
+        def self.<strong>pgrams</strong>(s, o, v)
+
+        <a class="method-permalink" href="#pgrams%28s%2Co%2Cv%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="pgramv(v,o,s)-class-method">
+      <div class="signature">
+        
+        def self.<strong>pgramv</strong>(v, o, s)
+
+        <a class="method-permalink" href="#pgramv%28v%2Co%2Cs%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="phoneme_color(r,g,b)-class-method">
+      <div class="signature">
+        
+        def self.<strong>phoneme_color</strong>(r, g, b)
+
+        <a class="method-permalink" href="#phoneme_color%28r%2Cg%2Cb%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h1><a id="phoneme-color" class="anchor" href="#phoneme-color">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Phoneme Color</h1>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="plure(enemy_name,player)-class-method">
+      <div class="signature">
+        
+        def self.<strong>plure</strong>(enemy_name, player)
+
+        <a class="method-permalink" href="#plure%28enemy_name%2Cplayer%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h1><a id="enemy-mechanics" class="anchor" href="#enemy-mechanics">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Enemy Mechanics</h1>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="pstun(enemy_name,player)-class-method">
+      <div class="signature">
+        
+        def self.<strong>pstun</strong>(enemy_name, player)
+
+        <a class="method-permalink" href="#pstun%28enemy_name%2Cplayer%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="ptrap(enemy_name,player,location)-class-method">
+      <div class="signature">
+        
+        def self.<strong>ptrap</strong>(enemy_name, player, location)
+
+        <a class="method-permalink" href="#ptrap%28enemy_name%2Cplayer%2Clocation%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="row(a,b,c)-class-method">
+      <div class="signature">
+        
+        def self.<strong>row</strong>(a, b, c)
+
+        <a class="method-permalink" href="#row%28a%2Cb%2Cc%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h2><a id="selectors" class="anchor" href="#selectors">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Selectors</h2>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="sinon(noun,c1,c2,c3)-class-method">
+      <div class="signature">
+        
+        def self.<strong>sinon</strong>(noun, c1, c2, c3)
+
+        <a class="method-permalink" href="#sinon%28noun%2Cc1%2Cc2%2Cc3%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="sov(s,o,v)-class-method">
+      <div class="signature">
+        
+        def self.<strong>sov</strong>(s, o, v)
+
+        <a class="method-permalink" href="#sov%28s%2Co%2Cv%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="sub(fn,sn)-class-method">
+      <div class="signature">
+        
+        def self.<strong>sub</strong>(fn, sn)
+
+        <a class="method-permalink" href="#sub%28fn%2Csn%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="vos(v,o,s)-class-method">
+      <div class="signature">
+        
+        def self.<strong>vos</strong>(v, o, s)
+
+        <a class="method-permalink" href="#vos%28v%2Co%2Cs%29-class-method">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="vso(v,o,s)-class-method">
+      <div class="signature">
+        
+        def self.<strong>vso</strong>(v, o, s)
+
+        <a class="method-permalink" href="#vso%28v%2Co%2Cs%29-class-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <h1><a id="uncertain-use" class="anchor" href="#uncertain-use">  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>Uncertain Use</h1>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+
+
+  
+  <h2>
+    <a id="macro-detail" class="anchor" href="#macro-detail">
+  <svg class="octicon-link" aria-hidden="true">
+    <use href="#octicon-link"/>
+  </svg>
+</a>
+    Macro Detail
+  </h2>
+  
+    <div class="entry-detail" id="define_method(name,content)-macro">
+      <div class="signature">
+        
+        macro <strong>define_method</strong>(name, content)
+
+        <a class="method-permalink" href="#define_method%28name%2Ccontent%29-macro">#</a>
+      </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+
+
+  
+
+
+</div>
+
+</body>
+</html>
